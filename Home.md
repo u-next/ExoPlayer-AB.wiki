@@ -8,7 +8,10 @@
 * **N**: define current playback position as rewind point
 * **H**: rewind to the position defined by N
 
+## Read Test Content List from Remote JSON File
 
+## Zoom and Pan
+* Zoom and pan can be performed on video playback screen using two-finger gesture and single finger swipe 
 
 
 
